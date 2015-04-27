@@ -1,4 +1,5 @@
 SPI is an MPSSE mode
+ * http://www.ftdichip.com/Support/Documents/AppNotes/AN_135_MPSSE_Basics.pdf
 
 cs_bits = 0x90, pindir = 0x93
 
