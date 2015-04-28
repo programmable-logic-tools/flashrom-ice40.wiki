@@ -1,3 +1,13 @@
+# New devices to support
+* iCEstick
+* iCE40 HX8K breakout board
+
+# Functions to support
+* flash to SRAM
+* flash to external PROM/NAND
+* flash to internal NAND (if present)
+
+# FTDI
 SPI is an MPSSE mode
  * http://www.ftdichip.com/Support/Documents/AppNotes/AN_135_MPSSE_Basics.pdf
 
