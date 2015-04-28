@@ -1,13 +1,13 @@
-# New devices to support
-* iCEstick
-* iCE40 HX8K breakout board
+### New devices to support
+* [iCEstick](https://github.com/matthiasbock/Hardware/tree/gh-pages/Technologies%20and%20components/Programmable%20logic/Lattice%20HX1K-STICK-ENV%20iCEstick)
+* [iCE40 HX8K breakout board](https://github.com/matthiasbock/Hardware/tree/gh-pages/Technologies%20and%20components/Programmable%20logic/Lattice%20HX8K-B-ENV%20breakout%20board)
 
-# Functions to support
+### Functions to support
 * flash to SRAM
 * flash to external PROM/NAND
 * flash to internal NAND (if present)
 
-# FTDI
+### FTDI
 SPI is an MPSSE mode
  * http://www.ftdichip.com/Support/Documents/AppNotes/AN_135_MPSSE_Basics.pdf
 
