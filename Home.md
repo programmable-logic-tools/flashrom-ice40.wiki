@@ -3,9 +3,10 @@
 2. [iCE40 HX8K breakout board](https://github.com/matthiasbock/Hardware/tree/gh-pages/Technologies%20and%20components/Programmable%20logic/Lattice%20HX8K-B-ENV%20breakout%20board)
 
 ### Functions to support
-* flash to SRAM
-* flash to external PROM/NAND
-* flash to internal NAND (if present)
+* read from onboard serial flash memory
+* flash to onboard serial flash memory
+* flash to FPGA's SRAM
+* (flash to FPGA's one-time-writeable PROM)
 
 ### FTDI
 SPI is an MPSSE mode
