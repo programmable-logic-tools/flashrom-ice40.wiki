@@ -4,9 +4,9 @@
 
 ### Functions to support
 * read from onboard serial flash memory
-* flash to onboard serial flash memory
-* flash to FPGA's SRAM
-* (flash to FPGA's one-time-writeable PROM)
+* write to onboard serial flash memory
+* write to FPGA's SRAM
+* (write to FPGA's one-time-writeable PROM)
 
 ### FTDI
 SPI is an MPSSE mode
