@@ -2,6 +2,8 @@
 1. [iCEstick](https://github.com/matthiasbock/Hardware/tree/gh-pages/Technologies%20and%20components/Programmable%20logic/Lattice%20HX1K-STICK-ENV%20iCEstick)
 2. [iCE40 HX8K breakout board](https://github.com/matthiasbock/Hardware/tree/gh-pages/Technologies%20and%20components/Programmable%20logic/Lattice%20HX8K-B-ENV%20breakout%20board)
 
+Both have a [Micron N25Q032A13ESC40F](http://www.micron.com/parts/nor-flash/serial-nor-flash/n25q032a13esc40f) serial flash chip onboard.
+
 ### Functions to support
 * read from onboard serial flash memory
 * write to onboard serial flash memory
